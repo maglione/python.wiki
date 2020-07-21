@@ -1,4 +1,3 @@
-# Python 04 - Estruturas de Repetição
 ## Loop for
 Estrutura do loop:
 ```python
