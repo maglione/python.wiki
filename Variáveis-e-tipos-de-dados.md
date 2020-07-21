@@ -1,4 +1,3 @@
-# Python - Variáveis e Tipos de Dados
 ## Tipo numérico
 ```python
 x = 1000000
