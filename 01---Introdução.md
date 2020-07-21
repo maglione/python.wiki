@@ -76,5 +76,3 @@ print("{0} tem {1} anos".format(nome, idade))
 print(f'{nome} tem {idade} anos, nasceu em {2020 - int(idade)}')
 
 ```
-
-#tecnologia/cursos/python
