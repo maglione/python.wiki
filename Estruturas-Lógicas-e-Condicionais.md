@@ -1,4 +1,3 @@
-# Python - Estruturas Lógicas e Condicionais
 ## if / elif / else
 ```python
 # : representam o início do bloco, que deve estar identado preferencialmente com 4 espacos
