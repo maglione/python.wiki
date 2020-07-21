@@ -1,4 +1,3 @@
-# Python - Introdução
 ## PEP - Python Enhancement Proposals
 Easter egg - Zen of Python
 ```python
